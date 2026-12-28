@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "activity-inspector",
+  "version": "${version}",
+  "name": "Activity Inspector",
+  "description": "Passive Meteor addon that scores chunks by growth and player-activity signs (kelp, amethyst, cocoa, deepslate traffic) and shows them in an ESP and scope-style HUD.",
+  "authors": [
+    "you"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.activityinspector.ActivityInspectorAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "255,160,40",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}
